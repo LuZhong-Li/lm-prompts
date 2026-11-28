@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "prompts",
   "revision": "2026.11.28.1",
-  "commit": "",
+  "commit": "c774fcb1bd5434040d4e24149af55ddebccbe026",
   "generated_at": "2026-11-27T21:14:20Z",
   "min_app_version": "1.0.0",
   "sig": null,

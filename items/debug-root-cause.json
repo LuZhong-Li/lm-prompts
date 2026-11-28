@@ -1,0 +1,25 @@
+{
+  "id": "debug-root-cause",
+  "name": "排障：先定位再给方案",
+  "version": "1.0.0",
+  "summary": {
+    "zh": "禁止猜，按\"现象-证据-假设-验证\"输出",
+    "en": "禁止猜，按\"现象-证据-假设-验证\"输出"
+  },
+  "payload": "payload/debug-root-cause.md",
+  "variables": [
+    "symptom",
+    "logs",
+    "context"
+  ],
+  "targets": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "tags": [
+    "official"
+  ],
+  "size": 767,
+  "payload_sha256": "5d527a35d053cfa154a6f4ced55dd226e55d3bbc04afc937e8fc38089e9a1751"
+}

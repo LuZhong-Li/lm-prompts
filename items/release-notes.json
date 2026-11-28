@@ -1,0 +1,24 @@
+{
+  "id": "release-notes",
+  "name": "发版说明生成",
+  "version": "1.0.0",
+  "summary": {
+    "zh": "把一堆提交记录压成用户看得懂的更新说明",
+    "en": "把一堆提交记录压成用户看得懂的更新说明"
+  },
+  "payload": "payload/release-notes.md",
+  "variables": [
+    "gitLog",
+    "version"
+  ],
+  "targets": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "tags": [
+    "official"
+  ],
+  "size": 678,
+  "payload_sha256": "c49d9bc5cc57ac98419adc569c10418d761fc856bdaa8905c8cba3ba67986e7e"
+}

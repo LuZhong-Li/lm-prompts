@@ -1,0 +1,24 @@
+{
+  "id": "code-review",
+  "name": "代码评审（先风险后风格）",
+  "version": "1.0.0",
+  "summary": {
+    "zh": "按严重程度输出可执行的评审意见，不写客套话",
+    "en": "按严重程度输出可执行的评审意见，不写客套话"
+  },
+  "payload": "payload/code-review.md",
+  "variables": [
+    "language",
+    "diff"
+  ],
+  "targets": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "tags": [
+    "official"
+  ],
+  "size": 783,
+  "payload_sha256": "3cc0a063b945cce409ae620d6bbfc2379df667a4114d2ef6eb0db37347e8496b"
+}

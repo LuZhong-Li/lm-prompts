@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "kind": "prompts",
+  "revision": "2026.11.28.1",
+  "commit": "",
+  "generated_at": "2026-11-27T21:14:20Z",
+  "min_app_version": "1.0.0",
+  "sig": null,
+  "items": [
+    {
+      "id": "release-notes",
+      "name": "发版说明生成",
+      "summary": {
+        "zh": "把一堆提交记录压成用户看得懂的更新说明",
+        "en": "把一堆提交记录压成用户看得懂的更新说明"
+      },
+      "version": "1.0.0",
+      "path": "items/release-notes.json",
+      "sha256": "b65cf7b33f551bc6cb5278cb4cf4456fc9f907c0c801a89fe0af7e3252a32b90",
+      "payload": "payload/release-notes.md",
+      "payload_sha256": "c49d9bc5cc57ac98419adc569c10418d761fc856bdaa8905c8cba3ba67986e7e",
+      "size": 678,
+      "tags": [
+        "official"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "code-review",
+      "name": "代码评审（先风险后风格）",
+      "summary": {
+        "zh": "按严重程度输出可执行的评审意见，不写客套话",
+        "en": "按严重程度输出可执行的评审意见，不写客套话"
+      },
+      "version": "1.0.0",
+      "path": "items/code-review.json",
+      "sha256": "7f2b91861bf8954d3580b8547a03a2aabec912d820d8fe9ecba4906b5d992a4c",
+      "payload": "payload/code-review.md",
+      "payload_sha256": "3cc0a063b945cce409ae620d6bbfc2379df667a4114d2ef6eb0db37347e8496b",
+      "size": 783,
+      "tags": [
+        "official"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "chinese-polish",
+      "name": "中文润色（保留信息量）",
+      "summary": {
+        "zh": "把机翻腔、长定语、被动句改成人话，不删事实",
+        "en": "把机翻腔、长定语、被动句改成人话，不删事实"
+      },
+      "version": "1.0.0",
+      "path": "items/chinese-polish.json",
+      "sha256": "ad6636ec0fbf7d356b9107b7f3eb1552d02491eaf9f9ce2e44bf9e864345577c",
+      "payload": "payload/chinese-polish.md",
+      "payload_sha256": "f8342b15585c1cdea6dd54400b2cadd0e5b5cfca87c5dddf64877deb9ef992bc",
+      "size": 497,
+      "tags": [
+        "official"
+      ],
+      "min_app_version": "1.0.0"
+    },
+    {
+      "id": "debug-root-cause",
+      "name": "排障：先定位再给方案",
+      "summary": {
+        "zh": "禁止猜，按\"现象-证据-假设-验证\"输出",
+        "en": "禁止猜，按\"现象-证据-假设-验证\"输出"
+      },
+      "version": "1.0.0",
+      "path": "items/debug-root-cause.json",
+      "sha256": "22701af917d80f5c5bc591ccdfe68d4f219f3e45e9d0a92f0df25cb267631533",
+      "payload": "payload/debug-root-cause.md",
+      "payload_sha256": "5d527a35d053cfa154a6f4ced55dd226e55d3bbc04afc937e8fc38089e9a1751",
+      "size": 767,
+      "tags": [
+        "official"
+      ],
+      "min_app_version": "1.0.0"
+    }
+  ]
+}

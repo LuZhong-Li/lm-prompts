@@ -1,0 +1,24 @@
+{
+  "id": "chinese-polish",
+  "name": "中文润色（保留信息量）",
+  "version": "1.0.0",
+  "summary": {
+    "zh": "把机翻腔、长定语、被动句改成人话，不删事实",
+    "en": "把机翻腔、长定语、被动句改成人话，不删事实"
+  },
+  "payload": "payload/chinese-polish.md",
+  "variables": [
+    "text",
+    "tone"
+  ],
+  "targets": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "tags": [
+    "official"
+  ],
+  "size": 497,
+  "payload_sha256": "f8342b15585c1cdea6dd54400b2cadd0e5b5cfca87c5dddf64877deb9ef992bc"
+}
